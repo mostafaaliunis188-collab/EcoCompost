@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d2b">
+<title>EcoCompost | From Food Waste to Natural Wealth</title>
+<style>
+:root{--green:#174b35;--green2:#28734e;--lime:#c7df9b;--cream:#f7f6ee;--ink:#203128;--muted:#66766c;--white:#fff;--line:#e4e9df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+header{position:sticky;top:0;z-index:10;background:rgba(18,61,43,.97);color:white;box-shadow:0 4px 18px #102b1d22}
+.nav{max-width:1120px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px}.logo span{color:var(--lime)}
+nav{display:flex;gap:19px;flex-wrap:wrap}nav a{color:#edf5ed;text-decoration:none;font-size:.9rem}nav a:hover{color:var(--lime)}
+.hero{background:linear-gradient(115deg,#103d2b 0%,#1f6746 60%,#71975a 100%);color:white;overflow:hidden}
+.hero-inner{max-width:1120px;margin:auto;padding:86px 22px 92px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;color:var(--lime);font-weight:700;font-size:.78rem}
+h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.04;margin:14px 0 20px;max-width:700px}
+.hero p{font-size:1.15rem;color:#e4efe6;max-width:590px}
+.btn{display:inline-block;margin-top:18px;padding:13px 22px;border-radius:30px;background:var(--lime);color:#173d2b;text-decoration:none;font-weight:800}
+.hero-art{min-height:300px;border:1px solid #ffffff44;border-radius:28px;background:radial-gradient(circle at 50% 30%,#b5d48b 0 8%,transparent 9%),linear-gradient(145deg,#ffffff18,#ffffff05);display:flex;align-items:center;justify-content:center;position:relative}
+.compost-bag{width:190px;height:235px;background:linear-gradient(135deg,#e9d8b4,#c8b18b);border-radius:18px 18px 26px 26px;transform:rotate(-5deg);box-shadow:15px 20px 35px #09281766;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#244b34;border:7px solid #f2e8d2}
+.compost-bag strong{font-family:Georgia,serif;font-size:1.45rem}.compost-bag small{letter-spacing:2px;margin-top:8px}.leaf{font-size:2.6rem}
+.float{position:absolute;background:#fff;color:var(--green);padding:10px 15px;border-radius:14px;font-weight:700;box-shadow:0 8px 20px #09281733}.float.one{top:28px;left:18px}.float.two{bottom:28px;right:15px}
+section{max-width:1120px;margin:auto;padding:75px 22px}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head .eyebrow{color:var(--green2)}h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:8px 0 12px;color:var(--green)}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:19px;padding:24px;box-shadow:0 8px 25px #20312808}.card .num{width:42px;height:42px;border-radius:13px;background:#eaf2e2;color:var(--green);display:grid;place-items:center;font-weight:800;margin-bottom:15px}.card h3{margin:0 0 8px;color:var(--green)}.card p{margin:0;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:#fff;border-radius:18px;padding:22px;border:1px solid var(--line)}.step b{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--green);color:#fff;border-radius:50%;margin-bottom:10px}.step h3{margin:4px 0 7px;color:var(--green)}.step p{margin:0;color:var(--muted)}
+.soft{background:#edf2e7;max-width:none}.soft>div{max-width:1120px;margin:auto;padding:70px 22px}.accounting{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}.accounting .card{height:100%}ul.clean{list-style:none;padding:0;margin:0}ul.clean li{padding:10px 0;border-bottom:1px solid var(--line)}ul.clean li:last-child{border:0}.tag{display:inline-block;background:#e9f2e5;color:var(--green);font-weight:700;font-size:.78rem;padding:4px 9px;border-radius:20px;margin-right:8px}
+.table-wrap{overflow-x:auto;background:white;border-radius:18px;border:1px solid var(--line)}table{width:100%;border-collapse:collapse;min-width:480px}th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line)}th{background:#eaf1e5;color:var(--green)}tr:last-child td{border:0}.profit{font-weight:800;color:var(--green);font-size:1.1rem}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}.metric{background:var(--green);color:white;border-radius:17px;padding:20px}.metric span{display:block;color:#cfe2c6;font-size:.85rem}.metric strong{font-size:1.8rem}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.calc-panel{background:white;border:1px solid var(--line);padding:25px;border-radius:20px}.field{margin:14px 0}.field label{display:block;font-weight:700;margin-bottom:6px}.field input{width:100%;padding:12px;border:1px solid #cbd7c9;border-radius:10px;font:inherit}.result{background:#eaf2e2;border-radius:16px;padding:22px}.result strong{font-size:2.2rem;color:var(--green)}
+footer{background:#103d2b;color:#e6efe7;padding:35px 22px;text-align:center}footer strong{color:var(--lime)}footer p{margin:5px 0;color:#c8d8cb}
+@media(max-width:760px){.hero-inner{grid-template-columns:1fr;padding:60px 22px}.hero-art{min-height:260px}.cards,.steps{grid-template-columns:1fr 1fr}.accounting,.calc{grid-template-columns:1fr}nav{gap:10px}.nav{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.cards,.steps,.metrics{grid-template-columns:1fr}nav a{font-size:.82rem}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">Eco<span>Compost</span> 🌱</div><nav>
+<a href="#about">About</a><a href="#process">Process</a><a href="#accounting">Accounting</a><a href="#results">Financial Results</a><a href="#calculator">Calculator</a>
+</nav></div></header>
+
+<main>
+<div class="hero">
+ <div class="hero-inner">
+  <div><div class="eyebrow">Organic waste recycling business</div>
+   <h1>From Food Waste to Natural Wealth!</h1>
+   <p>We collect organic food waste and transform it into useful compost fertilizer for farmers, nurseries, and gardening shops.</p>
+   <a class="btn" href="#process">Discover how it works ↓</a>
+  </div>
+  <div class="hero-art"><div class="float one">♻ Reduce waste</div><div class="compost-bag"><div class="leaf">🌿</div><strong>EcoCompost</strong><small>ORGANIC FERTILIZER</small></div><div class="float two">🌱 Grow naturally</div></div>
+ </div>
+</div>
+
+<section id="about">
+ <div class="section-head"><div class="eyebrow">The project idea</div><h2>Waste can become a valuable resource</h2><p>EcoCompost is a small business that collects food waste from school cafeterias, restaurants, and fruit shops, then turns it into packaged organic compost fertilizer.</p></div>
+ <div class="cards">
+  <article class="card"><div class="num">01</div><h3>Collect</h3><p>Gather vegetable peels, fruit waste, and coffee grounds from local sources.</p></article>
+  <article class="card"><div class="num">02</div><h3>Transform</h3><p>Separate organic waste from plastic and other materials, then process the organic material into compost.</p></article>
+  <article class="card"><div class="num">03</div><h3>Sell</h3><p>Dry and package the finished fertilizer, calculate its production costs, and sell the bags to customers.</p></article>
+ </div>
+</section>
+
+<div class="soft" id="process"><div>
+ <div class="section-head"><div class="eyebrow">How the business works</div><h2>Six steps from scraps to soil</h2><p>The business combines an environmental process with practical business and accounting activities.</p></div>
+ <div class="steps">
+  <article class="step"><b>1</b><h3>Collect organic waste</h3><p>Collect vegetable peels, fruit waste, and coffee grounds.</p></article>
+  <article class="step"><b>2</b><h3>Sort the materials</h3><p>Separate organic waste from plastic and other materials.</p></article>
+  <article class="step"><b>3</b><h3>Make compost</h3><p>Process the selected organic waste into compost.</p></article>
+  <article class="step"><b>4</b><h3>Dry and package</h3><p>Prepare the finished fertilizer and package it into bags.</p></article>
+  <article class="step"><b>5</b><h3>Calculate costs</h3><p>Calculate the costs involved in producing the fertilizer.</p></article>
+  <article class="step"><b>6</b><h3>Sell and record</h3><p>Sell compost bags, record transactions, and calculate monthly profit.</p></article>
+ </div>
+</div></div>
+
+<section id="accounting">
+ <div class="section-head"><div class="eyebrow">Business management</div><h2>The accounting behind EcoCompost</h2><p>Every stage of the business can be recorded and monitored through an accounting system.</p></div>
+ <div class="accounting">
+  <div class="card"><h3>Accounting activities</h3><ul class="clean">
+   <li><span class="tag">Capital</span> Record the initial investment.</li>
+   <li><span class="tag">Purchases</span> Compost bins, packaging, and tools.</li>
+   <li><span class="tag">Supplies</span> Gloves, bags, and equipment.</li>
+   <li><span class="tag">Production</span> Labor, transport, and electricity costs.</li>
+   <li><span class="tag">Inventory</span> Monitor raw materials and finished compost.</li>
+   <li><span class="tag">Sales</span> Record fertilizer sales.</li>
+   <li><span class="tag">Expenses</span> Record operating costs.</li>
+   <li><span class="tag">Income statement</span> Calculate net profit or loss.</li>
+  </ul></div>
+  <div class="card"><h3>Excel 2019 accounting system</h3><p style="color:var(--muted)">The proposed workbook organizes the business records into these sections:</p><ul class="clean">
+   <li>01 — Dashboard: revenue, expenses, profit, and waste recycled</li>
+   <li>02 — Capital: initial investment</li><li>03 — Waste Collection: daily quantities collected</li>
+   <li>04 — Purchases: tools and packaging materials</li><li>05 — Production: compost production costs</li>
+   <li>06 — Inventory: finished fertilizer stock</li><li>07 — Sales: customer transactions</li>
+   <li>08 — Expenses: monthly operating expenses</li><li>09 — Income Statement: financial results</li>
+  </ul></div>
+ </div>
+</section>
+
+<div class="soft" id="results"><div>
+ <div class="section-head"><div class="eyebrow">Illustrative monthly example</div><h2>How the numbers work</h2><p>Example financial results in USD, assuming all 200 bags are sold and all listed costs relate to that month's production and sales.</p></div>
+ <div class="table-wrap"><table><thead><tr><th>Description</th><th>Amount</th></tr></thead><tbody>
+ <tr><td>Compost bags produced</td><td>200 bags</td></tr><tr><td>Selling price per bag</td><td>$3</td></tr><tr><td>Total sales revenue</td><td>$600</td></tr>
+ <tr><td>Organic waste collection</td><td>$40</td></tr><tr><td>Packaging materials</td><td>$60</td></tr><tr><td>Labor</td><td>$100</td></tr><tr><td>Transportation</td><td>$30</td></tr><tr><td>Electricity and other expenses</td><td>$20</td></tr><tr><td><b>Total expenses</b></td><td><b>$250</b></td></tr><tr><td class="profit">Net profit</td><td class="profit">$350</td></tr>
+ </tbody></table></div>
+ <div class="metrics"><div class="metric"><span>Bags produced</span><strong>200</strong></div><div class="metric"><span>Sales revenue</span><strong>$600</strong></div><div class="metric"><span>Net profit</span><strong>$350</strong></div></div>
+</div></div>
+
+<section id="calculator">
+ <div class="section-head"><div class="eyebrow">Interactive tool</div><h2>Try the profit calculator</h2><p>Change the example values to estimate revenue, expenses, and net profit.</p></div>
+ <div class="calc">
+  <div class="calc-panel">
+   <div class="field"><label for="bags">Number of bags sold</label><input id="bags" type="number" min="0" value="200"></div>
+   <div class="field"><label for="price">Selling price per bag ($)</label><input id="price" type="number" min="0" step=".01" value="3"></div>
+   <div class="field"><label for="costs">Total expenses ($)</label><input id="costs" type="number" min="0" step=".01" value="250"></div>
+  </div>
+  <div class="result"><span>Estimated net profit / loss</span><br><strong id="profit">$350.00</strong><p id="summary">Revenue: $600.00 − Expenses: $250.00</p></div>
+ </div>
+</section>
+
+<section>
+ <div class="section-head"><div class="eyebrow">Why EcoCompost?</div><h2>Environmental value and business learning</h2></div>
+ <div class="cards">
+  <article class="card"><div class="num">♻</div><h3>Recycling</h3><p>Introduces students to a real recycling business and helps reduce food waste.</p></article>
+  <article class="card"><div class="num">📊</div><h3>Accounting practice</h3><p>Includes purchases, sales, inventory, production costs, and financial statements.</p></article>
+  <article class="card"><div class="num">🌍</div><h3>Business opportunity</h3><p>Connects environmental protection with entrepreneurship and a potential market in Lebanon.</p></article>
+ </div>
+</section>
+</main>
+<footer><strong>EcoCompost</strong><p>From Food Waste to Natural Wealth!</p><p>Reducing food waste • Producing natural fertilizer • Creating economic value</p></footer>
+
+<script>
+const bags=document.getElementById('bags'), price=document.getElementById('price'), costs=document.getElementById('costs');
+function update(){
+ const revenue=(Math.max(0,Number(bags.value)||0))*(Math.max(0,Number(price.value)||0));
+ const expense=Math.max(0,Number(costs.value)||0);
+ const profit=revenue-expense;
+ document.getElementById('profit').textContent=(profit<0?'-$'+Math.abs(profit).toFixed(2):'$'+profit.toFixed(2));
+ document.getElementById('summary').textContent='Revenue: $'+revenue.toFixed(2)+' − Expenses: $'+expense.toFixed(2);
+}
+[bags,price,costs].forEach(el=>el.addEventListener('input',update));
+</script>
+</body>
+</html>
